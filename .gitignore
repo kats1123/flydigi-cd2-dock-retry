@@ -1,0 +1,5 @@
+*.bin
+*.elf
+*.jsonl
+__pycache__/
+.venv/
